@@ -1,0 +1,6 @@
+{
+  "name": "Parser_Ada",
+  "key": "ADA.key",
+  "extensions": [".ada", ".adb", ".ads"],
+  "entry": "app/parse_ADA.py"
+}

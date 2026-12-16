@@ -1,0 +1,22 @@
+{
+  "theme": "dark",
+  "outer_color": "#206f3e",
+  "name": "Parser_Ada",
+  "license": {
+    "developer": "Luis R. Lopez",
+    "developer_copyright": true,
+    "organization": "RedHorseVR",
+    "organization_copyright": true,
+    "year": "2026",
+    "type": "",
+    "file": "LICENSE"
+  },
+  "language": "PYTHON",
+  "run": {
+    "runtime": {
+      "runner": "python",
+      "entry": "app/parse_ADA.py",
+      "args": "test_files/TEST.ADA"
+    }
+  }
+}

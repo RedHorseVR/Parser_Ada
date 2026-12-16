@@ -1,0 +1,50 @@
+;@begininline
+generic(PRAGMA LIST(Off););// process
+generic(WITH Ada.Text_IO; USE Ada.Text_IO;);// set
+;@endinline
+input(PROCEDURE Factorial IS);//
+input(FUNCTION Factorial(N : Integer) RETURN Integer IS);//
+output(BEGIN);//
+branch(IF N <= 1);//
+path(THEN);//
+output(RETURN 1;);//
+path(ELSE);//
+output(RETURN N * Factorial(N - 1););//
+bend(END IF;);//
+branch(EXCEPTION);//
+path(WHEN Numeric_Error =>);//
+process(Put(" !"););//
+output(return -1;);//
+bend();//
+end(END Factorial;);//
+output(BEGIN);//
+loop(FOR I IN 2 .. 8 LOOP);//
+;@begininline
+generic(Put("Factorial of "););// process
+generic(Put( Integer'IMAGE(I) ););// process
+generic(Put(" = "););// process
+generic(Put_Line( Integer'IMAGE( Factorial(I) ) ););// process
+;@endinline
+lend(END LOOP;);//
+loop(FOR I IN 2 .. 8 LOOP);//
+;@begininline
+generic(Put("Factorial of "););// process
+generic(Put( Integer'IMAGE(I) ););// process
+generic(Put(" = "););// process
+generic(Put_Line( Integer'IMAGE( Factorial(I) ) ););// process
+;@endinline
+lend(END LOOP;);//
+end(END Factorial;);//
+set();//   Export  Date: 10:44:26 PM - 04:Oct:2024.
+
+;INSECTA EMBEDDED SESSION INFORMATION
+; 255 16777215 65280 16777088 16711680 32896 8421504 0 255 255 16777215 4227327 2097168
+;    _TEST.ADA   #   .
+; notepad.exe
+;INSECTA EMBEDDED ALTSESSION INFORMATION
+; 30 120 1536 864 1 110   378   72    ADA.key  0
+;INSECTA EMBEDDED VIEW INFORMATION
+; comments 1
+; codetab Code tree
+; codeorder Code tree|Flow code|Objects
+; export _TEST.ADA
