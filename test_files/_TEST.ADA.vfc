@@ -1,0 +1,74 @@
+;@begininline
+generic();// set ----------------------------------------------------------------------------
+generic();// set                                                                           --
+generic();// set   FILENAME      : _TEST.ADA                                               --
+generic();// set   LANGUAGE      : ADA                                                     --
+generic();// set   DESCRIPTION   :                                                         --
+generic();// set   CREATED ON    : 10:57:13 AM - 12:Dec:2026                               --
+generic();// set   CREATED BY    :                                                         --
+generic();// set   ORGANIZATION  :                                                         --
+generic();// set   COPYRIGHT     :                                                         --
+generic();// set   LICENSE       :                                                         --
+generic();// set   VERSION       :                                                         --
+generic();// set   LAST SAVED    : 11:02:56 AM - 12:Dec:2026                               --
+generic();// set                                                                           --
+generic();// set   ----------------------------------------------------------------------  --
+generic();// set   Exported by VFlow from TEST.ADA.vfc | check 766cefca65e04c23            --
+generic();// set   EXPORTED ON   : 11:02:56 AM - 12:Dec:2026                               --
+generic();// set   BUILT WITH    : VFlow 2.0.318; Zygote IDE <<<<<<< HEAD                  --
+generic();// set                                                                           --
+generic();// set ----------------------------------------------------------------------------
+generic(PRAGMA LIST(Off););// process  process
+generic(WITH Ada.Text_IO; USE Ada.Text_IO;);// set
+;@endinline
+input(PROCEDURE Factorial IS);//
+input(FUNCTION Factorial(N : Integer) RETURN Integer IS);//
+output(BEGIN);//
+branch(IF N <= 1);//
+generic();//
+path(THEN);//
+output(RETURN 1;);//
+path(ELSE);//
+output(RETURN N * Factorial(N - 1););//
+bend(END IF;);//
+branch(EXCEPTION);//
+path(WHEN Numeric_Error =>);//
+process(Put(" !"););//
+output(return -1;);//
+bend();//
+end(END Factorial;);//
+output(BEGIN);//
+loop(FOR I IN 2 .. 8 LOOP);//
+;@begininline
+generic(Put("Factorial of "););// process  process
+generic(Put( Integer'IMAGE(I) ););// process
+generic(Put(" = "););// process
+generic(Put_Line( Integer'IMAGE( Factorial(I) ) ););// process
+;@endinline
+lend(END LOOP;);//
+loop(FOR I IN 2 .. 8 LOOP);//
+;@begininline
+generic(Put("Factorial of "););// process  process
+generic(Put( Integer'IMAGE(I) ););// process
+generic(Put(" = "););// process
+generic(Put_Line( Integer'IMAGE( Factorial(I) ) ););// process
+;@endinline
+lend(END LOOP;);//
+end(END Factorial;);//
+;@begininline
+generic();// set  Export  Date: 10:44:26 PM - 04:Oct:2024.
+generic();// set  VFlow export 11:02:56 AM - 12:Dec:2026  lines 31  chars 653  check v1:fca1a311
+;@endinline
+
+;INSECTA EMBEDDED SESSION INFORMATION
+; 255 16777215 65280 16777088 16711680 32896 8421504 0 255 255 16777215 4227327 2097168
+;    __TEST.ADA   #   .
+; notepad.exe
+;INSECTA EMBEDDED ALTSESSION INFORMATION
+; 40 60 2048 1080 1 110 378 72 ADA.key 0
+;INSECTA EMBEDDED VIEW INFORMATION
+; colours language
+; comments 1
+; codetab Code tree
+; codeorder Code tree|Flow code|Objects
+; export __TEST.ADA

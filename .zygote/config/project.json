@@ -18,5 +18,23 @@
       "entry": "app/parse_ADA.py",
       "args": "test_files/TEST.ADA"
     }
+  },
+  "deploy": {
+    "requirements": "app_tree/requirements.txt",
+    "window": true,
+    "args": "",
+    "include": [
+      "app",
+      "app_tree/language/ADA/language.json",
+      "app_tree/requirements.txt",
+      ".zygote/VERSION.txt",
+      "app_tree/dependencies.json"
+    ],
+    "exclude": [
+      "test_files"
+    ],
+    "built_version": "PARSER_ADA_0.1.0",
+    "target": "folder",
+    "run_setup": false
   }
 }
